@@ -17,6 +17,7 @@ Variables de entorno (.env):
 
 import os
 from pathlib import Path
+import time
 
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -33,12 +34,16 @@ METADATA_CSV = DATA_DIR / "metadata.csv"
 QDRANT_LOCAL_PATH = DATA_DIR / "qdrant_local"
 
 # --- OpenAI ---------------------------------------------------------------
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-OPENAI_CHAT_MODEL = os.getenv("OPENAI_CHAT_MODEL", "gpt-4o-mini")
-EMBEDDING_MODEL = "text-embedding-3-small"
-VECTOR_DIM = 1536
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+OPENAI_CHAT_MODEL = os.getenv("OPENAI_CHAT_MODEL", "models/gemini-2.5-flash")
+OPENAI_CHAT_MODEL_FALLBACK = os.getenv("OPENAI_CHAT_MODEL_FALLBACK", "models/gemini-2.0-flash")
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+VECTOR_DIM = 384
 
-openai_client = OpenAI(api_key=OPENAI_API_KEY)
+openai_client = OpenAI(
+    api_key=GEMINI_API_KEY,
+    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+)
 
 # --- Qdrant ---------------------------------------------------------------
 QDRANT_URL = os.getenv("QDRANT_URL")
@@ -89,3 +94,31 @@ CONTRACT_TYPES = [
     "hosting",
     "otro",
 ]
+
+# --- Llamada al chat con modelo de respaldo --------------------------------
+def chat_completion(messages, tools=None, tool_choice="auto", temperature=0.0):
+    """Llama al chat. Si el modelo principal devuelve rate limit (429), reintenta
+    automáticamente con el modelo de respaldo definido en el .env."""
+    modelos, vistos = [], set()
+    for m in (OPENAI_CHAT_MODEL, OPENAI_CHAT_MODEL_FALLBACK):
+        if m and m not in vistos:
+            vistos.add(m)
+            modelos.append(m)
+
+    ultimo_error = None
+    for modelo in modelos:
+        try:
+            kwargs = {"model": modelo, "messages": messages, "temperature": temperature}
+            if tools is not None:
+                kwargs["tools"] = tools
+                kwargs["tool_choice"] = tool_choice
+            return openai_client.chat.completions.create(**kwargs)
+        except Exception as e:
+            ultimo_error = e
+            s = str(e)
+            if "429" in s or "RESOURCE_EXHAUSTED" in s.upper():
+                print(f"  [chat] '{modelo}' saturado (429), probando modelo de respaldo...")
+                time.sleep(2)
+                continue
+            raise  # otro tipo de error: no insistir
+    raise ultimo_error

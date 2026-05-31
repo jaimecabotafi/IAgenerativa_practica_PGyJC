@@ -21,15 +21,22 @@ Además este módulo contiene la lógica de CITAS VERIFICABLES (build_context,
 verify_citations), que es lo que permite que el analista cite [n] y que después
 comprobemos que esas citas existen y que las frases entrecomilladas aparecen
 literalmente en el fragmento citado.
+
+Nota sobre embeddings: se calculan en LOCAL con sentence-transformers
+(all-MiniLM-L6-v2, 384 dimensiones). Así no se depende de la cuota de ninguna
+API para indexar/buscar; el LLM de chat (Gemini) se usa solo para razonar.
 """
 
 import json
 import re
+import time
 from datetime import datetime
 from typing import List, Dict, Optional, Tuple
+from functools import lru_cache
 
 import pandas as pd
 from qdrant_client.models import Filter, FieldCondition, MatchValue, Range
+from src.config import OPENAI_CHAT_MODEL, OPENAI_CHAT_MODEL_FALLBACK
 
 from src.config import (
     openai_client,
@@ -42,25 +49,54 @@ from src.config import (
 
 
 # =========================================================================
-#  Embeddings
+#  Embeddings (modelo LOCAL, sin API)
 # =========================================================================
 
+@lru_cache(maxsize=1)
+def _embed_model():
+    """Carga el modelo de embeddings una sola vez (se descarga ~90 MB la
+    primera vez y queda cacheado)."""
+    from sentence_transformers import SentenceTransformer
+    return SentenceTransformer(EMBEDDING_MODEL)
+
+
 def get_embedding(text: str) -> List[float]:
-    """Embedding de un único texto."""
-    resp = openai_client.embeddings.create(model=EMBEDDING_MODEL, input=text)
-    return resp.data[0].embedding
+    """Embedding de un único texto, calculado en local."""
+    return _embed_model().encode(text, normalize_embeddings=True).tolist()
 
 
-def get_embeddings(texts: List[str], batch_size: int = 100) -> List[List[float]]:
-    """Embeddings de una lista de textos, en lotes (mucho más rápido y barato
-    que llamar uno a uno). Se usa en la indexación."""
-    vectores: List[List[float]] = []
-    for i in range(0, len(texts), batch_size):
-        lote = texts[i:i + batch_size]
-        resp = openai_client.embeddings.create(model=EMBEDDING_MODEL, input=lote)
-        vectores.extend([d.embedding for d in resp.data])
-    return vectores
+def get_embeddings(texts: List[str], batch_size: int = 64) -> List[List[float]]:
+    """Embeddings de una lista de textos, en local y por lotes."""
+    vs = _embed_model().encode(
+        texts,
+        batch_size=batch_size,
+        normalize_embeddings=True,
+        show_progress_bar=True,
+    )
+    return [v.tolist() for v in vs]
 
+def chat_completion(messages, tools=None, tool_choice="auto", temperature=0.0):
+    """Llama al chat de Gemini con el modelo principal y, si hay rate limit (429),
+    reintenta con el modelo de respaldo definido en el .env."""
+    modelos = [OPENAI_CHAT_MODEL, OPENAI_CHAT_MODEL_FALLBACK]
+    ultimo_error = None
+    for modelo in modelos:
+        for intento in range(3):
+            try:
+                kwargs = {"model": modelo, "messages": messages, "temperature": temperature}
+                if tools is not None:
+                    kwargs["tools"] = tools
+                    kwargs["tool_choice"] = tool_choice
+                return openai_client.chat.completions.create(**kwargs)
+            except Exception as e:
+                ultimo_error = e
+                if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e).upper():
+                    time.sleep(2)          # pequeña espera y reintento
+                    continue
+                raise                       # otro error -> no insistir
+        # agotados los reintentos de este modelo -> probar el siguiente
+        print(f"  [chat] '{modelo}' saturado, probando modelo de respaldo...")
+    raise ultimo_error
 
 # =========================================================================
 #  Utilidades de fechas y filtros

@@ -11,7 +11,7 @@ Esto fuerza a que toda afirmación esté anclada a un fragmento concreto y, por
 tanto, sea verificable.
 """
 
-from src.config import openai_client, OPENAI_CHAT_MODEL
+from src.config import chat_completion
 
 ANALYST_SYSTEM_PROMPT = """Eres un analista jurídico experto en contratos comerciales.
 Recibes una pregunta y una lista de FRAGMENTOS de contrato recuperados, cada uno con un
@@ -42,9 +42,5 @@ def run_analyst_agent(task: str, contracts_context: str) -> str:
         {"role": "system", "content": ANALYST_SYSTEM_PROMPT},
         {"role": "user", "content": f"Pregunta: {task}\n\nFragmentos disponibles:\n{contracts_context}"},
     ]
-    response = openai_client.chat.completions.create(
-        model=OPENAI_CHAT_MODEL,
-        messages=messages,
-        temperature=0.2,
-    )
+    response = chat_completion(messages, temperature=0.2)
     return response.choices[0].message.content

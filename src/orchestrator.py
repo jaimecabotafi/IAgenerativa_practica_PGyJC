@@ -19,7 +19,7 @@ Detalles de implementación importantes frente a la versión anterior:
 import json
 from datetime import datetime
 
-from src.config import openai_client, OPENAI_CHAT_MODEL
+from src.config import chat_completion
 from src.rag_agent import run_rag_agent
 from src.analyst_agent import run_analyst_agent
 from src.tools import verify_citations, format_sources_appendix
@@ -96,12 +96,7 @@ def run_orchestrator(user_question: str, history: list = None) -> str:
     rag_sources = []
 
     for _ in range(5):
-        response = openai_client.chat.completions.create(
-            model=OPENAI_CHAT_MODEL,
-            messages=messages,
-            tools=ORCHESTRATOR_TOOLS,
-            tool_choice="auto",
-        )
+        response = chat_completion(messages, tools=ORCHESTRATOR_TOOLS, tool_choice="auto")
         message = response.choices[0].message
 
         if not message.tool_calls:

@@ -16,7 +16,7 @@ import json
 from datetime import datetime
 from typing import Dict, List
 
-from src.config import openai_client, OPENAI_CHAT_MODEL
+from src.config import chat_completion
 from src.tools import dispatch_tool, CONTENT_TOOLS
 
 RAG_TOOLS = [
@@ -123,13 +123,7 @@ def run_rag_agent(task: str) -> Dict:
     next_id = 1
 
     for _ in range(4):  # límite de iteraciones para evitar bucles
-        response = openai_client.chat.completions.create(
-            model=OPENAI_CHAT_MODEL,
-            messages=messages,
-            tools=RAG_TOOLS,
-            tool_choice="auto",
-            temperature=0.0,
-        )
+        response = chat_completion(messages, tools=RAG_TOOLS, tool_choice="auto", temperature=0.0)
         message = response.choices[0].message
 
         if not message.tool_calls:
