@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/qdrant_local/
+data/processed/
+data/llm_debug/

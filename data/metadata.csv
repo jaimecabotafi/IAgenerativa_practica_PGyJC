@@ -1,0 +1,791 @@
+contract_type,parties,start_date,end_date,jurisdiction,penalties,termination_clause,key_obligations,filename,raw_text
+alianza estratégica,"['The University of Texas M. D. Anderson Cancer Center', 'Adaptimmune LLC', 'Adaptimmune Limited']",2016-09-23,,"Texas, USA",,,"{'MD Anderson': ['Conduct Studies in accordance with the relevant protocol', 'Ensure compliance with Applicable Laws', 'Provide necessary personnel and resources'], 'Adaptimmune': ['Provide funding for the Studies', 'Sponsor any Clinical Study', 'Ensure compliance with disclosure requirements']}",ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT.PDF,"***Certain portions of this exhibit have been omitted based on a request for confidential treatment pursuant to Rule 24b-2 under the Securities Exchange Act of 1934, as amended. The omitted portions have been filed separately with the Securities and Exchange Commission.
+
+## STRATEGIC ALLIANCE AGREEMENT
+
+This Strategic Collaboration Agreement ('Agreement'), effective as of the 23rd day of  September, 2016 ('Effective Date'), is entered into by and between The University of Texas M. D. Anderson Cancer Center, with a place of business located at 1515 Holcombe Blvd., Houston, TX 77030, USA ('MD Anderson'), a member institution of The University of Texas System ('System') and Adaptimmune LLC, with a place of business located at 2001 Market Street, Philadelphia, PA 1903, USA ('Adaptimmune'); and Adaptimmune Limited, with a place of business at 101 Milton Park, Abingdon, Oxfordshire, OX14 4RY ('Adaptimmune Limited') (MD Anderson and Adaptimmune each a 'Party' and collectively the 'Parties').
+
+## WITNESSETH
+
+Whereas Adaptimmune and Adaptimmune Limited are biotechnology companies involved in the field of research, development and marketing of pharmaceutical products and therapies, including the sponsorship of clinical trials.
+
+Whereas MD Anderson is a comprehensive cancer research, treatment, and prevention center, with scientists and technicians in substantive fields relating to cancer research.
+
+Whereas the Parties hereby wish to establish a strategic alliance, as further described herein, ('Alliance') whereby Adaptimmune will provide funding and in-kind support for: (a) one or more preclinical studies ('Pre-clinical Studies'); and (b) one or more clinical and related correlative studies ('Clinical Studies') to be conducted by MD Anderson pursuant to this Agreement (each such Clinical Study or Pre-clinical Study, a 'Study,' and all such Clinical Studies and Pre-clinical Studies, the 'Studies.').
+
+Now therefore , in consideration of the premises and the mutual covenants and"
+servicios,"['Aduro Biotech, Inc.', 'IREYA B.V']",2020-07-01,2020-12-31,California,"In the event of a breach of the Nonsolicitation clause, Aduro shall be entitled to entry of injunctive relief and recovery of damages.",Either party may terminate this Agreement at any time on prior written notice to the other.,"{'Aduro': ['Pagar al Consultor por los Servicios a la tarifa acordada.', 'Proporcionar información y documentación necesaria para la realización de los Servicios.', 'Notificar al Consultor sobre la divulgación de Información Confidencial.'], 'Consultant': ['Proporcionar asesoramiento y consulta a Aduro.', 'Mantener la confidencialidad de la Información Confidencial.', 'No solicitar a empleados de Aduro durante el período restringido.']}","ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1).PDF","## CONSULTING AGREEMENT
+
+Aduro Biotech, Inc., with a place of business at 740 Heinz Avenue, Berkeley, CA 94710 ('Aduro') and IREYA B.V having an address at Staalwijkstraat 16, 2313 XR Leiden, the Netherlands, represented by Andrea van Elsas, ('Consultant') agree to all terms and conditions of this Consulting Agreement ('Agreement') dated June 1, 2020, effective as of July 1, 2020 ('Effective Date').
+
+1. Services . At the request and direction of Aduro and the agreement of Consultant, Consultant will provide advice and consultation to Aduro with respect to its research, clinical development programs and other business matters as requested by Aduro from time to time.
+
+2. Compensation and Expenses . Aduro shall pay Consultant for the Services at the rate of €500 per hour. On a monthly basis, Consultant shall submit to Aduro an invoice for the hours worked along with itemized documentation and receipts and other information for pre-approved travel and/or out-ofpocket expenses as Aduro reasonably requests at the time reimbursement is requested. Consultant will not incur any travel and/or other out-of-pocket expenses of more than €5,000 individually or €20,000 in the aggregate without the prior written consent of Aduro. Aduro shall pay Consultant any amounts due that are not reasonably disputed by Aduro, by check or direct bank deposit, within thirty days after receiving the invoice. Consultant's sole compensation for the Services shall be the amounts set forth above in this Section 2. Invoices shall be sent to the attention of:
+
+ap@aduro.com Attn: Accounts Payable
+
+3. Term of Agreement . This Agreement shall begin on the Effective Date and shall continue until December 31, 2020, unless extended or earlier terminated. Either party may terminate this Agreement at any time on prior written notice to the other. This Agreement may be extended upon mutual written agreement of the parties.
+
+## 4. Confidential Information .
+
+(a) 'Confidential Information' means any information, "
+servicios,"['Hanover Direct, Inc.', 'The Deerskin Companies, Inc.']",1999-08-09,2000-08-09,New Jersey,The Company shall have the right to terminate this Agreement without penalty if HDI fails to have the Site fully operational within seventy (70) days from the date of this Agreement.,This Agreement shall continue for a period of one (1) year from the Effective Date and shall be automatically renewed for an additional one year period unless terminated by either Party upon ninety (90) days written notice.,"{'Hanover Direct, Inc.': ['Design, develop, implement, operate, maintain and manage the Site.', 'Bear all costs associated with the design, development, implementation, operation, maintenance and management of the Site.', 'Provide the Company with access to a computer system on which the Site will be stored and operated.'], 'The Deerskin Companies, Inc.': ['Provide all Content to HDI to be included in the Site no later than ten (10) days from the date this Agreement has been executed.', 'Bear all costs associated with the processing of customer orders.', 'Retain the right to establish a web site for the purpose of offering closeout merchandise.']}",AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT.PDF,"EXHIBIT 10.2
+
+## SITE DEVELOPMENT AND HOSTING AGREEMENT
+
+This SITE DEVELOPMENT AND HOSTING AGREEMENT (the ""Agreement"") dated as of August 9, 1999 is made between Hanover Direct, Inc. (""HDI""), a New Jersey Corporation, located at 1500 Harbor Boulevard, Weehawken, NJ 07087, and The Deerskin Companies, Inc. (the ""Company""), a Nevada corporation, located at 2500 Arrowhead Drive, Carson City, NV 89706. Each of the parties hereto shall be referred to as a ""Party"".
+
+In consideration of the mutual promises and covenants set forth below, HDI and the Company agree as follows:
+
+1. HDI's Responsibilities.
+
+1.1 HDI shall design, develop, implement, operate, maintain and manage, and enable the Company to establish a presence on the World Wide Web (""Site"") to make available to Internet users on demand, men's and women's apparel and accessories from the Deerskin Catalog (""Deerskin Products""). As used in this Agreement, ""Deerskin Products"" shall not include (i) closeout merchandise which the Company may identify as ""Deerskin"" branded items, if such is the case, nor (ii) products from the Company's Joan Cook Catalog.
+
+1.2 HDI shall bear all costs associated with the design, development, implementation, operation, maintenance and management of the Site, including, without limitation, technology and labor.
+
+1.3 HDI shall host and maintain the Site on a server provided by HDI.
+
+1.4 HDI shall provide the Company with access to, and
+
+the right to use, a computer system on which the Site will be stored and operated, with a direct Internet connection of shared but greater than T-1 bandwidth, plus capacity to process continuously during burst periods. HDI shall also provide the Company with access to HDI's software and Content administration tools for purposes of allowing the Company to monitor current catalog information.
+
+1.5 For the purposes of collecting orders for Deerskin Products from the Site and to communicate to the Site the unavailability of certain Deerskin Products, HDI shall pr"
+colaboración,"['Anixa Biosciences, Inc.', 'OntoChem GmbH']",2020-04-14,,"Delaware, U.S.A.",,"This Agreement may be terminated by Anixa, without cause, upon at least thirty (30) days written notice to OntoChem.","{'Anixa': ['Pay OntoChem 100,002 Euros in six equal installments.', 'Provide reasonable requests for additional information relating to data generated under the Research Plan.', 'Select up to two hundred Hit Compounds within one year following completion of all activities under the Research Plan.'], 'OntoChem': ['Provide all deliverables set forth in the Research Plan.', 'Obtain any authorizations, approvals and licenses required for performance of the Research Plan.', 'Provide Anixa with weekly updates regarding its progress under the Research Program.']}",ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT.PDF,"## Redactions with respect to certain portions hereof denoted with '***'
+
+## COLLABORATION AGREEMENT
+
+This Collaboration Agreement (the ' Agreement ') is made as of April 14 th , 2020 (the ' Effective Date ') by and between Anixa Biosciences, Inc., a Delaware corporation, located at 3150 Almaden Expressway, Suite 250, San Jose, CA 95118, U.S.A. (' Anixa '), and OntoChem GmbH, a German limited liability company, located at Blücherstr. 24, D-06120 Halle (Saale), Germany (' OntoChem '). Anixa and OntoChem are referred to herein individually as a ' Party ' and collectively as the ' Parties .'
+
+WHEREAS, the Parties wish to collaborate in the discovery and development of novel drug candidates for the treatment of COVID-19 in accordance with the terms and conditions of this Agreement.
+
+NOW, THEREFORE, in consideration of the premises and the mutual promises set forth in this Agreement, and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:
+
+## 1. Defined Terms.
+
+1.1  ' Affiliate ' means, with respect to a Party, any entity directly or indirectly controlled by, controlling or under common control with such Party. For purposes of this definition, 'control' means (a) ownership of fifty percent (50%) (or such lesser percentage which is the maximum allowed to be owned by a foreign entity or investor in a particular jurisdiction) or more of the outstanding voting stock or other ownership interest of an entity, or (b) possession of the power to (i) elect, appoint, direct or remove fifty percent (50%) or more of the members of the board of directors or other governing body of an entity or (ii) otherwise direct or cause the direction of the management or policies of an entity by contract or otherwise.
+
+1.2 ' Hit Compound ' means any chemical entity that is determined in performing the Research Plan to meet the Hit Criteria.
+
+1.3 ' Hit Criteria ' means the criteria identified as 'Hit Criteria' as set for"
+servicios,"['AZUL LINHAS AÉREAS BRASILEIRAS S/A', 'AVIONS DE TRANSPORT REGIONAL, G.I.E.']",2015-03-09,,"Brasil, Francia",El incumplimiento de las obligaciones puede resultar en la terminación del contrato y la indemnización de pérdidas.,Cualquiera de las partes puede terminar el contrato en caso de insolvencia o incumplimiento material.,"{'AZUL LINHAS AÉREAS BRASILEIRAS S/A': ['Cumplir con las obligaciones de pago.', 'Operar al menos un avión.', 'Devolver cualquier artículo no utilizable al Reparador.'], 'AVIONS DE TRANSPORT REGIONAL, G.I.E.': ['Proveer servicios para la flota de aviones de la Compañía.', 'Cumplir con las obligaciones de entrega.', 'Cumplir con las obligaciones de seguro.']}",AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1.pdf,"<!-- image -->
+
+## CONFIDENTIAL TREATMENT REQUESTED - REDACTED COPY
+
+Confidential Treatment has been requested for portions of this Exhibit. Confidential portions of this Exhibit are designated by [*****]. A complete version of this Exhibit has been filed separately with the Securities and Exchange Commission.
+
+## GLOBAL MAINTENANCE AGREEMENT
+
+Contract No. DS/CS-3957/14 issue 7
+
+Between
+
+AZUL LINHAS AÉREAS BRASILEIRAS S/A
+
+(as Company )
+
+and
+
+AVIONS DE TRANSPORT REGIONAL, G.I.E. (as Repairer )
+
+March 9th, 2015
+
+AZUL-ATR
+
+Page 1/110
+
+Global Maintenance Master Agreement DS/CS-3957/14/Issue 7
+
+Exhibit 10.3
+
+## CONTENTS
+
+|   Clause |                                          |   Page |
+|----------|------------------------------------------|--------|
+|       1. | SUBJECT-MATTEROFTHEAGREEMENT             |      6 |
+|       2. | DEFINITIONSANDINTERPRETATION             |      6 |
+|       3. | DURATIONANDRENEWAL                       |     15 |
+|       4. | EXCUSABLEDELAY                           |     15 |
+|       5. | SERVICES,LEASEANDOBLIGATIONSOFTHEPARTIES |     16 |
+|       6. | DELIVERIES                               |     18 |
+|       7. | WORKORDERS                               |     20 |
+|       8. | INSURANCES                               |     21 |
+|       9. | WARRANTIES                               |     22 |
+|      10. | PRICES                                   |     22 |
+|      11. | RECONCILIATION                           |     22 |
+|      12. | INVOICINGANDPAYMENTTERMS                 |     23 |
+|      13. | SECURITYDEPOSIT                          |     26 |
+|      14. | DISCLAIMER                               |     27 |
+|      15. | LIABILITYANDINDEMNITY                    |     27 |
+|      16. | TERMINATION                              |     28 |
+|      17. | CONDITIONSPRECEDENT                      |     31 |
+|      18. | EXPORTCONTROL                            |     31 |
+|      19. | NOTICES                                  |     31 |
+|      20."
+desarrollo,"['Cargill, Incorporated', 'BioAmber S.A.S.']",2010-04-15,,"Minnesota, USA; Pomacle, France; Ontario, Canada",,,"{'Cargill': ['Permitir a BioAmber financiar el BRI Project', 'Realizar el Scale-up and Production Project', 'Convertir la planta de producción de Pomacle para utilizar CB1'], 'BioAmber': ['Financiar el BRI Project', 'Escalar la producción de ácido succínico', 'Obtener aprobaciones regulatorias para el uso de la cepa CB1']}",BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment.pdf,"## AMENDMENT 1 TO DEVELOPMENT AGREEMENT
+
+This is the First Amendment ( ' First Amendment ' ) to the Development Agreement ( ' Development Agreement ' ) entered into on April 15, 2010, by and between Cargill, Incorporated through its Bio Technology Development Center, having its principal place of business at 15407 McGinty Road West, Wayzata, Minnesota 55391 USA ( ' Cargill ' ) and BioAmber S.A.S., having a place of business at Route de Bazancourt, F-51110, Pomacle France ( ' BioAmber ' ). This First Amendment will be effective as of July 5, 2011, upon the signature of both Cargill and BioAmber.
+
+Cargill and Bioamber mutually agree as follows:
+
+1. Section 2.2 of the Development Agreement is hereby amended to allow Cargill at its sole discretion to apply [***] during the period of July 5, 2011, through September 30, 2011, to perform the Work Plan in addition to the [***] specified in the unamended Section 2.2. The terms for compensation and expenses for these additional FTEs will be as provided for the original FTEs in Section 2.2.
+2. Other than as expressly modified by this First Amendment, all terms and conditions of the Development Agreement continue without modification.
+
+The Parties, through their authorized representatives, hereby agree to the terms and conditions of this First Amendment.
+
+## CARGILL, INCORPORATED
+
+BIOAMBER S.A.S.
+
+| Bio Technology Development Center   |                                    |
+|-------------------------------------|------------------------------------|
+| /s/ Jack Staboch                    | /s/ Jim Millis                     |
+| Signature                           | Signature                          |
+| VPBioTDC                            | CTO                                |
+| Title                               | Title                              |
+| 7/14/11                             | 7/18/11                            |
+| Cargill Confidential                | Cargill Confidential               |
+|                         "
+transporte,"['JSC NOC KazakhOil', 'JSC Karakudukmunay']",2000-01-31,,Republic of Kazakhstan,The Principal shall be solely liable in front of the Purchaser for violations of the Off-take Agreement conditions.,Either Party may terminate the Contract by giving written notice at least 65 days prior to the end of the Initial Term or any subsequent extension.,"{'Company': ['Assist in obtaining required official export permissions.', 'Accept Karakuduk Commodity from the Principal at Metering Point 719.', 'Execute all customs formalities for transit transportation.'], 'Principal': ['Deliver Karakuduk Commodity to the Company at Metering Point 719.', 'Independently conclude contracts with the Buyer on selling Crude Oil for export.', 'Obtain required official export permissions for release of the batch of Commodity.']}",CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT.PDF,"Exhibit 10.66
+
+## TRANSPORTATION CONTRACT
+
+Astana                                         January 31, 2000 PREAMBLE JSC NOC KazakhOil, hereinafter referred to as the ""Company"", in the person of Executive Marketing Director Ms. A. M. Rakhimbekov, acting on the basis of the Power of Attorney (1) 1-13 dated January 3, 2000, on the one side and JSC Karakudukmunay, hereinafter referred to as the ""Principal"" in the person of General Director Mr. N. D. Klinchev and Financial Director Mr. R. Moore, acting on the basis of the Charter, on the other side, collectively referred to as the ""Parties"", have entered into this Transportation Contract (the ""Contract"") and hereby agree as follows: 1. SUBJECT OF THE CONTRACT 1.1  The Company, at the expense and on the instructions of the Principal, shall arrange transportation for export in batches to the far abroad of crude oil (""Commodity"") belonging to the Principal and shall provide such other services in connection therewith as are provided in this Contract. 1.2  The volume of a batch of Commodity transported hereunder shall be determined in accordance with the monthly schedules of transit and distribution of Kazakhstany oil. 2. DEFINITIONS AND INTERPRETATION 2.1  As used in the Contract, the following terms have the meanings indicated: ""Buyer"" means STASCO in its capacity as Buyer under the Offtake Agreement and any other person in its capacity as buyer under any Other Agreement. ""Commodity"" is defined in item 1.1. ""Company"" is defined in the Preamble to this Contract. ""Contract"" is defined in the Preamble to this Contract. ""CPC Blend"" means the blend of crude oil generally available at the CPC Terminal that complies with minimum specifications agreed by the Principal and STASCO pursuant to the Offtake Agreement. ""CPC Pipeline"" means the pipeline being constructed by the Caspian Pipeline Consortium from the Tengiz field to Novorossiysk. ""CPC Pipeline Operational Date"" means the last day of the month in which (i) the CPC Pipeline i"
+servicios,"['CURO RECEIVABLES FINANCE II, LLC', 'CURO MANAGEMENT, LLC']",2020-04-08,,Delaware,The Servicer shall indemnify and hold harmless the Owner from any losses due to acts or omissions of the Servicer in breach of this Agreement.,The Agreement shall terminate upon the Owner no longer owning any Receivables or upon written notice of termination by the Owner to the Servicer.,"{'Owner': ['Provide necessary documents to the Servicer.', 'Indemnify the Servicer for certain liabilities.', 'Maintain ownership of Receivables.'], 'Servicer': ['Service and administer the Serviced Assets.', 'Perform all duties assigned in the Loan Agreement.', 'Maintain appropriate records and books of account.']}",CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.PDF,"between
+
+## SERVICING AGREEMENT
+
+## CURO RECEIVABLES FINANCE II, LLC, as Owner
+
+and
+
+CURO MANAGEMENT, LLC, as Servicer
+
+Dated as of April 8, 2020
+
+This SERVICING AGREEMENT (this 'Agreement') is entered into as of April 8, 2020, by and between  CURO RECEIVABLES FINANCE II, LLC, a Delaware limited liability company (the 'Owner'), and CURO MANAGEMENT, LLC, a Delaware limited liability company, as servicer (the 'Servicer').
+
+Capitalized terms used but not defined herein shall have the meanings set forth in Annex A attached hereto.
+
+## W I T N E S S E T H:
+
+WHEREAS, the Owner desires to have the Servicer to master service the Serviced Assets, to perform certain of the duties of the Owner, and to provide such additional services consistent with the terms of this Agreement and the Loan Documents as the Owner may from time to time request; and
+
+WHEREAS, the Servicer has the capacity to provide the respective services required hereby and is willing to perform such services for the Owner on the terms set forth herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, and other good and valuable consideration, the receipt and adequacy of which are hereby acknowledged, the parties agree as follows:
+
+Section 1.  Servicing Duties of the Servicer.
+
+(a)  The Owner authorizes Curo Management, LLC, to act, and Curo Management, LLC, agrees to act, as an independent contractor, as the Servicer effective upon the date hereof.
+
+(b) From and after the date on which a Receivable or Participation Interest, as applicable, is sold to the Owner, the Servicer shall service and administer each related Serviced Asset for the benefit of the Owner and shall extend, amend or otherwise modify such Serviced Asset, by complying in all material respects with the following (collectively, the 'Servicing Standard'): (A) reasonable care, using that degree of skill and attention that the Servicer exercises with respect to comparable receivables that it services for itself or others,"
+patrocinio,"['Eco Science Solutions, Inc.', 'Stephen Marley']",2017-11-14,,Michigan,Termination for cause if Talent fails to perform duties or breaches any covenant.,Either party can terminate with ten days written notice for specific breaches.,"{'Eco Science Solutions, Inc.': ['Provide Talent with 1,000,000 shares of restricted common stock.', 'Monthly payment of $10,000 for social communications.', ""Pay for expenses related to Talent's services.""], 'Stephen Marley': ['Act as a spokesperson and provide endorsement.', 'Provide two production sessions upon request.', 'Not endorse competing products during the term.']}",EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement.pdf,"## ENDORSEMENT AGREEMENT
+
+THIS ENDORSEMENT AGREEMENT (the ""Agreement"") is dated as of this 14th day of November 2017 (""Effective Date""), by and between Eco Science Solutions, Inc. (""ESSI""), a Nevada corporation, and Stephen Marley (""Talent""), an individual.
+
+## AGREEMENT
+
+1.  Engagement. ESSI engages Talent and Talent hereby accepts the engagement to act as a Spokesperson for ESSI, and to provide his endorsement of all ESSI products and services, domestically and worldwide.
+
+2. Term of Agreement. The term of this Agreement shall be for one (1) year commencing on the Effective Date and automatically renewing annually thereafter, unless either party provides a thirty-day notice of written termination one to the other (""Term"").
+
+3. Grant. During the Term and subject to the limitations set forth in Paragraphs 9 and 10, ESSI shall have the right to use the name, image, likeness, characterization, visual and audio representation of Talent (""Talent Attributes"") in connection with the ESSI product suite, in the venue(s) as follows:
+
+A. Promotional Territories (""Territories"") shall include various online, outdoor, radio and television promotional spots (specific promotional spots and content specifics to be mutually agreed upon) promoting the ESSI product suite (""Commercial Placements"") aired in various venues as determined to best suit the needed promotion of ESSI products;
+
+B. On ESSI's downloaded apps (UseHerbo, Herbo Wallet, FitRx) and websites (www.useherbo.com; www.eccossi.com) (""Websites""), of which new ESSI owns and operates downloadable apps and websites may be added to this list at the will of ESSI; and
+
+C. ESSI Natural Supplementation Products.
+
+D. In ESSI product-related press releases (of which only ESSI may produce and publish).
+
+In connection with any ESSI's usage of Talent Attributes as outlined above in Paragraphs 3(A)-(D) that are applicable to Dietary Supplements, ESSI will feature the following disclaimer in close proximity to said usage: ""STEPHEN MARLEY "
+cooperación,"['e.l.f. Beauty, Inc.', 'Marathon Partners Equity Management, LLC', 'Marathon Partners L.P.', 'Marathon Focus Fund L.P.', 'Marathon Partners LUX Fund, L.P.', 'Cibelli Research & Management, LLC', 'Mario Cibelli']",2020-07-01,,Delaware,,,"{'Company': ['Take necessary action to appoint the New Director as a Class III director.', 'Include proposals in the 2020 Annual Meeting.', 'Amend the 2016 Equity Incentive Award Plan.'], 'Marathon Parties': ['Vote shares in favor of Board nominees.', 'Withdraw nominations for Class I directors.', 'Maintain Minimum Ownership Threshold.']}","ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT.PDF","## COOPERATION AGREEMENT
+
+This Cooperation Agreement (' Agreement ') is entered into as of July 1, 2020, by and between e.l.f. Beauty, Inc., a Delaware corporation (the ' Company '), and Marathon Partners Equity Management, LLC (' Marathon Partners '), Marathon Partners L.P., Marathon Focus Fund L.P., Marathon Partners LUX Fund, L.P., Cibelli Research &amp; Management, LLC and Mario Cibelli (collectively, the ' Marathon Parties ') (each of the Company, on the one hand, and the Marathon Parties, on the other hand, a ' Party ' to this Agreement, and collectively, the ' Parties ').
+
+## RECITALS
+
+WHEREAS, the Marathon Parties have voting power or sole dispositive power or otherwise have beneficial ownership of 2,585,000 shares of the common stock, par value $0.01 per share, of the Company (the ' Common Stock ') as of the date of this Agreement;
+
+WHEREAS, Marathon Partners submitted a letter to the Company on May 28, 2020 (the ' Nomination Notice ') nominating a slate of director candidates to be elected to the Board of Directors of the Company (the ' Board ') at the Company's 2020 Annual Meeting of Shareholders (the ' 2020 Annual Meeting '); and
+
+WHEREAS, as of the date of this Agreement, the Company and the Marathon Parties have determined to come to an agreement with respect to certain matters set forth below.
+
+NOW, THEREFORE, in consideration of the foregoing premises and the mutual covenants and agreements contained herein, and for other good and valuable consideration, the receipt and sufficiency of which are acknowledged, the Parties to this Agreement, intending to be legally bound, agree as follows:
+
+1. Board Nomination; Certain Information; Other Board and Company Actions.
+
+(a) Lori Keith (the ' New Director ') has provided the Company with (i) fully completed and executed copies of the Company's standard director &amp; officer questionnaire, representation and agreement letter, and other reasonable and customary director onboarding documentation, including (A) "
+distribución,"['Tripath Technology, Inc.', 'Uniquest Corporation']",1998-07-01,,California,Tripath may terminate the Agreement with thirty days written notice if the Distributor becomes insolvent or takes steps to make an arrangement with creditors.,Either party may terminate this Agreement for any reason with thirty days written notice.,"{'Tripath': ['Furnish technical and marketing information for the Products.', 'Honor all orders acknowledged prior to the effective date of any termination.', 'Provide reasonable access to records during audits.'], 'Distributor': ['Use best efforts to develop the local market and promote the sales of Products.', 'Maintain sufficient inventory of Products for prompt delivery.', 'Submit monthly reports of inventory and sales.']}","ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF","## DISTRIBUTOR AGREEMENT
+
+## EXHIBIT 10.8
+
+Tripath Technology, Inc. 3900 Freedom Circle Suite # 200 Santa Clara, CA 95054 Tel: (408) 567-3000 Fax: (408) 567-3003
+
+This Agreement is effective 7/1/98 ('Effective Date') between Tripath Technology, Inc. ('Tripath'), and
+
+Uniquest Corporation 780 Montague Expressway Suite 406 Santa Jose, CA 95131
+
+Tripath and Distributor intend to establish Distributor as a non-exclusive Distributor for Tripath products in the following designated Territory, subject to the terms and conditions of this Agreement.
+
+Korea
+
+## 1. Products
+
+- 1.1 'Products' means the Tripath semiconductor products identified by Tripath in writing from time to time.
+- 1.2 Tripath may discontinue manufacture or sale, or otherwise treat as obsolete, any or all of the Products covered by this Agreement upon thirty days written notice.
+
+## 2. Appointment and Term
+
+- 2.1 For the term of this Agreement, Tripath appoints Distributor as a non-exclusive distributor for the Products in the Territory, subject to Tripath's direct sales activities under Section 4.
+- 2.2 Distributor will use best efforts to develop the local market and promote the sales of Products within the Territory. Distributor will not sell outside the Territory without Tripath's prior written permission, which will not be unreasonably withheld.
+- 2.3 After one month's written notice, Tripath may in its discretion amend (i) the Products, and/or (ii) the Territory.
+- 2.4 Tripath reserves the right to appoint other distributors in or out of the Territory who may sell into the Territory.
+- 2.5 Distributor's appointment is for a term of one year from the Effective Date, renewable automatically unless terminated under Section 18
+
+## 3. Distributor Responsibilities
+
+- 3.1 Distributor will maintain an adequately trained sales organization, capable of fulfilling its obligation under Subsection 2.2.
+- 3.2 Tripath will furnish technical and marketing information (such as sales aids and
+
+## Distributor Agreement
+"
+servicios,"['Florida Chemical Company, LLC', 'Flotek Chemistry, LLC']",2019-02-28,2023-12-31,Delaware,FCC shall be required to take all reasonable steps to fulfill its obligations if it fails to meet Flotek's orders.,Either party may terminate the Agreement upon written notice if the other party materially violates the Agreement and does not remedy the violation within 30 days.,"{'FCC': ['Supply Terpene Product to Flotek', 'Maintain adequate manufacturing capacity', 'Indemnify Flotek against claims related to Terpene Product'], 'Flotek': ['Order Terpene Product from FCC', 'Provide forecasts of orders', 'Pay FCC invoices within 60 days']}",FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.PDF,"## Information identified with '[***]' has been excluded from this exhibit because it is both not material and would likely cause competitive harm to the registrant if publicly disclosed.
+
+## SUPPLY AGREEMENT
+
+This Supply Agreement (the 'Agreement') is entered into as of February 28, 2019 by and between Florida Chemical Company, LLC, a Delaware limited liability company ('FCC') and Flotek Chemistry, LLC, an Oklahoma limited liability company ('Flotek').
+
+WHEREAS, the parties desire to set forth the terms pursuant to which FCC will supply certain products to Flotek; and
+
+NOW, THEREFORE, in consideration of the foregoing recitals and the mutual covenants and agreements contained herein, the parties do hereby agree as follows:
+
+## 1. Definitions. For purposes hereof:
+
+'Affiliate' means any party controlled by, controlling under common control with, the party to whom the reference is made.
+
+'Margin' means $[***] per pound of Terpene Product.
+
+'Maximum Quantity' means [***] pounds of Terpene Product per Year, prorated for any partial Year included in the Term.
+
+'Minimum Quantity' means [***] pounds of Terpene Product per Year, prorated for any partial Year included in the Term.
+
+'Product Price' means with respect to a pound of Terpene Product the Terpene Cost of that Terpene Product, plus the Margin.
+
+'Terpene Cost' means the cost per pound to FCC of the raw materials incorporated by FCC into Terpene Product, computed based on the methodology used by FCC to account for its inventory (e.g. LIFO, FIFO) (provided that such method is in accordance with Generally Accepted Accounting Principles, consistently applied), plus a deemed allocation of other manufacturing costs of FCC of $[***] per pound.
+
+'Terpene Product' means terpene from citrus with a minimum d-limonene content of 94%, with the specifications set forth in Exhibit A to this Agreement.
+
+'Year' means a calendar year.
+
+2. Purchase and Sale. Flotek will from time to time during the Term purchase from FCC, and FCC wil"
+servicios,"['FreeCook', ""Mitchell's Web Advance, PLC""]",2018-01-11,2018-05-03,,,,"{'Client': ['Pagar a la empresa $5,000 por el diseño y desarrollo del sitio web.', 'Proporcionar contenido escrito para el sitio web en el formato requerido.', 'Aceptar cambios en el alcance del trabajo mediante órdenes de cambio.'], 'Company': ['Diseñar y desarrollar el sitio web de acuerdo con el alcance del trabajo.', 'Proporcionar servicio al cliente relacionado con el sitio web.', 'Entregar el sitio web dentro del plazo especificado.']}",Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement.pdf,"## Website Design, Development and Hosting Agreement
+
+This Website Design, Development and Hosting Agreement the ('Agreement') is entered into on January 11, 2018 by and between Natalija Tunevic, director of FreeCook (hereinafter referred to as 'Client') and Mitchell Vitalis, director of Mitchell's Web Advance, PLC (hereinafter referred to as 'Company').
+
+1.  Website Design and Development. Client agrees to pay to Company the sum of  $5,000 (the 'Contract Price') to design and develop a website for Client (the 'Client Website') in accordance with the accompanying Scope of Work, attached to this Agreement as Exhibit A.
+2. (a)  Change Orders. Any changes to the Scope of Work following the execution of this Agreement requiring Additional Work must be submitted to and accepted by Company in writing as a 'Change Order'. The costs of any such changes shall be added to the Contract Price. Additional Work shall be defined as the addition or revision of pages, graphics, or other features, any text, graphic or page design or programming requiring more than two rounds of textual or graphical revisions, substantial revisions to text and/or content provided by Client, changes to elements which have been finalized, or significant changes in the Scope of Work.
+3. (b) Due Dates and Delays. Company will use its best efforts to deliver the Client Website in the time frame specified in the Scope of Work. Terms of the project: 12 weeks from February 8, 2018 to May 3, 2018. Client acknowledges and agrees that any due dates set forth in the Scope of Work are subject to delay if Company does not receive the required materials or documentation in a timely manner or in the required format or if approvals are delayed by Client or if the Scope of Work is changed by Client.
+4. (c)  Client Submitted Content. All written content submitted by Client for use in the Client Website must be typewritten, proofread and delivered to Company in the body of an email message or as a Microsoft Word electron"
+otro,"['ExxonMobil Research and Engineering Company', 'FuelCell Energy, Inc.']",,,State of Delaware,,,"{'ExxonMobil': ['Provide notice of intent to file patent applications', 'Bear its own costs associated with participating in the Steering Committee', 'Grant FCE rights to practice Program Results for Power Applications and Hydrogen Applications'], 'FCE': ['Conduct research and development for the Program', 'Hold Program Information in confidence', 'Notify ExxonMobil upon changing Technical Managers']}",FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement.pdf,"## JOINT DEVELOPMENT AGREEMENT between FUELCELL ENERGY, INC. and
+
+## EXXONMOBIL RESEARCH AND ENGINEERING COMPANY
+
+## TABLE OF CONTENTS
+
+| ARTICLE 1 - DEFINITIONS                                               |   1 |
+|-----------------------------------------------------------------------|-----|
+| ARTICLE 2 - PROGRAM                                                   |   1 |
+| ARTICLE 3 - PROGRAM GOVERNANCE                                        |   2 |
+| ARTICLE 4 - DISCLOSURE, CONFIDENTIALITY AND RESTRICTED USE            |   3 |
+| ARTICLE 5 - PUBLICITY AND PUBLICATIONS                                |   5 |
+| ARTICLE 6 - OWNERSHIP / PROCUREMENT OF PROGRAM RESULTS                |   6 |
+| ARTICLE 7 -LICENSE TO PROGRAM RESULTS                                 |   7 |
+| ARTICLE 8 - LICENSE TO BACKGROUND INFORMATION AND PATENTS             |   8 |
+| ARTICLE 9 - INFRINGEMENT OF THIRD PARTY PATENTS                       |  11 |
+| ARTICLE 10 - PAYMENT                                                  |  11 |
+| ARTICLE 11 - REPRESENTATIONS, WARRANTIES, INDEMNITIES AND LIABILITIES |  13 |
+| ARTICLE 12 - TERM AND TERMINATION                                     |  14 |
+| ARTICLE 13 - ARBITRATION AND GOVERNINGLAW                             |  17 |
+| ARTICLE 14 - ASSIGNMENT                                               |  18 |
+| ARTICLE 15 - FORCE MAJEURE                                            |  18 |
+| ARTICLE 16 - ADDRESSES AND NOTICES                                    |  18 |
+| ARTICLE 17 - COMPLIANCE                                               |  19 |
+| ARTICLE 18 - RECORDS AND AUDIT                                        |  20 |
+| ARTICLE 19 - TAXES                                                    |  20 |
+| ARTICLE 20 - ADDITIONAL PROVISIONS                                    |  20 |
+| APPENDIX A - DEFINITIONS                                              |  24 |
+| APPENDIX B - SAMPLE PROJECT DESCRIPTION FORMAT                        |  30 |
+
+## JOINT DEVELOPMENT AG"
+servicios,"[""Giggles N' Hugs, Inc."", 'Kiddo, Inc.']",2016-05-17,,California,"Termination by Company or Consultant for any material breach, which is not cured within 30 days after written notice of any such material breach.",Either party may terminate this agreement after 3 years following the effective date.,"{""Giggles N' Hugs, Inc."": ['Issue warrants to Consultant.', ""Provide necessary support for Consultant's services."", 'Ensure compliance with the terms of the agreement.'], 'Kiddo, Inc.': ['Provide services as an Independent Contractor.', 'Introduce investors and strategic partners.', 'Facilitate marketing and branding efforts.']}","GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF","## STRATEGIC ALLIANCE AGREEMENT
+
+This Strategic Alliance Agreement (this 'Agreement' ) is made and entered into as of May 17, 2016, (the 'Effective Date' ) by and between Giggles N' Hugs, Inc., a Nevada corporation (the 'Company' ), and Kiddo, Inc., a Florida corporation, Inc., ( 'Consultant' ).
+
+WHEREAS , Consultant is retained by the Company as an Independent Contractor to introduce investors, celebrity spokespersons, press and media relationships, raise public awareness of the company and its public securities, and for other services related to Consultant's expertise; and
+
+WHEREAS , the Company and Consultant have agreed upon, and wish to memorialize their agreement concerning the status and responsibilities of
+
+the parties.
+
+NOW, THEREFORE , the parties agree as follows:
+
+1. Services
+2. (a) General . Consultant shall use all best efforts to provide services including the following:
+- Capital
+- Introduction to key investors.
+- Introduction to strategic partners
+- Introduction to celebrity endorsement and involvement, including but not limited to celebrity investors.
+
+## ● Branding
+
+- Concept generation for overall brand strategy and market launch.
+- Facilitate and help structure strategic relationships partnerships with key influencers and celebrities and their children in various major markets, including NY and Los Angeles.
+
+## ● Marketing
+
+- Public relations and marketing services, including grass-roots campaign, social media, local and national TV interviews and shows, local and national newspaper and magazine exposure and interviews, investor relations and shareholder awareness.
+- Expansion of brand awareness through creating and managing social media alliances with mommy bloggers and studios to start using location/possible tie-ins to national and local events, including Super Saturday LA, Super Saturday Hamptons, etc.
+- Solicit Advertising and partnership opportunities with consultants current and future corporate clients
+- Introduction of company to NY mar"
+licencia,"['NATIONAL FOOTBALL MUSEUM, INC.', 'HOF Village Media Group, LLC']",2018-12-11,2034-12-31,Ohio,"Incumplimiento de pago de la Garantía Anual, tarifas de licencia y tarifas de personal.",Cualquiera de las partes puede terminar el contrato por incumplimiento material no subsanado tras aviso previo.,"{'NATIONAL FOOTBALL MUSEUM, INC.': ['Otorgar derechos de explotación de obras PFHOF.', 'Indemnizar a la Village Media Company por uso autorizado de obras PFHOF.', 'No otorgar licencias a terceros sin ofrecer primero a la Village Media Company.'], 'HOF Village Media Group, LLC': ['Pagar la Garantía Anual.', 'Obtener aprobación de PFHOF para la explotación de obras PFHOF.', 'Indemnizar a PFHOF por uso no autorizado de obras PFHOF.']}",GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement.pdf,"## MEDIA LICENSE AGREEMENT
+
+THIS MEDIA LICENSE AGREEMENT (this ' Agreement ') is made and effective as of the date of the Closing (as defined in the Merger Agreement (as defined below)) (the ' Effective Date '), between NATIONAL FOOTBALL MUSEUM, INC., an Ohio non-profit corporation, doing business as Pro Football Hall of Fame (' PFHOF '), HOF Village Media Group, LLC (the ' Village Media Company '), a Delaware limited liability company that is a wholly-owned subsidiary of HOF Village, LLC, a Delaware limited liability company (' HOFV ') and, solely for purposes of Section 4.5, HOFV; each a ' Party ' and collectively, the ' Parties '.
+
+## RECITALS
+
+- A. In connection with a Master Transaction Agreement dated December 11, 2018, as amended of even date herewith and as it may be amended or otherwise modified from time to time (the ' Master Transaction Agreement '), by and among the Parties and certain other parties, as well as other agreements referenced in the Master Transaction Agreement relating to the development of the Hall of Fame Village Complex (the ' Village '), the Parties have determined that it is appropriate and in the Parties' best interests to enter into a media license agreement for the exploitation of certain PFHOF assets by the Village Media Company and its Affiliates.
+- B. The Parties further desire to provide for the sharing of media-related opportunities between the Village Media Company and Hall of Fame Media Group, LLC, an Ohio limited liability company and indirect wholly-owned subsidiary of PFHOF (the ' HOF Media Company ').
+
+## AGREEMENT
+
+NOW THEREFORE, based upon the foregoing and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged (including but not limited to consideration outlined in the Master Transaction Agreement), and intending to be legally bound hereby, the Parties agree as follows:
+
+## 1. DEFINITIONS
+
+- 1.1 ' Advisory Board ' shall mean a board of advisors to the Village Media Company a"
+licencia,"['Blackwell Science Ltd', 'HealthGate', 'NCC Escrow International Limited']",1998-03-20,1998-04-30,UK,"NCC's total liability in respect of all claims arising under or by virtue of this Agreement shall not exceed the sum of (pounds)500,000.",NCC may terminate this Agreement after failure by the Owner or the Licensee to comply with a 30 day written notice from NCC to pay any outstanding fee.,"{'Owner': ['Deliver a copy of the Material to NCC within 30 days of the date of this Agreement.', 'Ensure that the Material is capable of being used to generate the latest version of the Package.', 'Deliver a replacement copy of the Material within 12 months of the last delivery.'], 'Licensee': ['Notify NCC of any change to the Package that necessitates a replacement deposit of the Material.', 'Pay the fees as per Schedule 4.', 'Use the Material only for the purpose of understanding, maintaining and correcting the Package.']}",HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement.pdf,"20.3.98                                                     30.4.98
+
+5
+
+SCHEDULE 3
+
+Project Managers
+
+The Publishers:
+
+Project Manager
+
+- ---------------
+
+Ian Bannerman
+
+Blackwell Science Ltd
+
+Osney Mead
+
+Oxford
+
+OX2 0EL
+
+UK
+
+e-mail: ian.bannerman@blacksci.co.uk tel: +44 (0)1865 206101
+
+## Deputy Project Manager
+
+- ----------------------Martin Clutterbuck Blackwell Science Ltd Osney Mead Oxford OX2 0EL UK
+
+e-mail: martin.clutterbuck@blacksci.co.uk tel: +44 (0)1865 206110
+
+Deputy Project Manager
+
+- ----------------------Anders Geertsen Munksgaard International Publishers Ltd 35 Norre Sogade, P.O. Box 2148 1016 Copenhagen K Denmark e-mail: ag@mail.munksgaard.dk
+
+tel: +45 77 33 31 03
+
+HealthGate:
+
+## Project Manager
+
+- ---------------Mark Israel HealthGate 380 Pleasant Street Suite 230 Malden MA 02148 USA tel: 781 321 6000 Ext 248
+
+e-mail: misra@healthgate.com
+
+## Deputy Project Manager
+
+- ----------------------
+
+Rick Lawson HealthGate 380 Pleasant Street Suite 230 Malden MA 02148 USA tel: 781 321 6000 Ext 211 e-mail: lawson@healthgate.com
+
+[INITIALS ILLEGIBLE]                                        [INITIALS ILLEGIBLE] 20.3.98                                                     30.4.98
+
+6
+
+SCHEDULE 4
+
+3
+
+SCHEDULE 4
+
+ESCROW AGREEMENT
+
+When the annexed escrow agreement is entered, the terms shall include those set out in the annexed letter from NCC Escrow International, the escrow agent, of 12 March 1998 by way of variation of NCC document STD001Y2K.UK.
+
+The Required Information at ii) shall be provided by the parties. The date of the Licence Agreement shall be the date of this agreement. The name of the package shall be ""HealthGate Electronic Journal Proprietary Software"". These words shall also appear in Schedule 1 of the escrow agreement. The parties shall provide the medium on which the source code shall be supplied, which in default of agreement shall be such medium as the escrow agent NCC Escrow International Limited thinks fit.
+
+The fees to be inserted in Schedul"
+servicios,"['DGT Corp.', 'Dolphin Industries Limited']",2006-06-01,,"Nevada, USA",Any violation will be subject to civil and criminal penalties.,DGT can terminate if Dolphin fails to meet obligations after notice; Dolphin can terminate if DGT fails to meet obligations after notice.,"{'DGT': ['Pay Dolphin USD10,000 for beta testing.', 'Guarantee payment for photo-editing work completed.', 'Provide written notice for renegotiation of price.'], 'Dolphin': ['Complete photo-editing services within 14 days.', 'Maintain separate accounts and records of services.', 'Deliver detailed photo-editing report annually.']}",HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT.PDF,"Between:
+
+And:
+
+WHEREAS:
+
+DGT is an internet provider of professional digital photo-editing services for photography studios and digital photo processors.
+
+Both parties are desirous of entering into this Agreement regarding the outsourcing of photo-editing services of DGT's clients in the North American market place and elsewhere.
+
+NOW THEREFORE THIS AGREEMENT WITNESSETH that both parties agrees as follows:
+
+- 1.DGT shall pay Dolphin USD10,000, for carrying out the beta testing of the quality of their photo-editing services and testing of the Internet bandwidth for file transmission. This amount is to be paid in two monthly installments, USD5,000 on the date of this Agreement and USD5,000, 30 days subsequent to the date of this Agreement;
+- 2.Upon successful completion of the beta testing stage, DGT will guarantee Dolphin the greater of: (1) USD5,000 for each 30 day period of photo-editing work completed for a total of 90 days (payment to be effective 30 days from the successful completion of the beta tests); or (2) a minimum of 3,300 pictures to be edited for each 30 day period for a total of 90 days at USD1.50 per finished digital photo;
+- 3.Dolphin agrees to complete its photo-editing services within 14 days of receiving the original digital photo files. The completed files must meet DGT pre-defined standards for finished products;
+- 4.Dolphin shall charge DGT USD1.50 per delivered, completed photo. The price per unit shall be open to renegotiation - in response to competitive pricing pressures - upon receipt of written notice at any time by either party;
+
+## PHOTO RETOUCHING OUTSOURCING AGREEMENT
+
+DGT Corp. Suite 207 - 1130 Austin Avenue,
+
+## Coquitlam, British Columbia, Canada V3K 3P5
+
+(hereinafter referred to as 'DGT')
+
+## Dolphin Industries Limited Room 1302 Golden Gate Commercial Bldg 136 Austin Road Tsimshatsui, Hong Kong (hereinafter referred to as 'Dolphin')
+
+- 5.Dolphin will provide photo-editing services exclusively, at DGT option, when the number of do"
+distribución,"['IMRS OPERATIONS INC.', 'Delteq Pte Ltd']",1994-04-15,,"Connecticut, U.S.A.",A late payment charge of the lesser of one and one-half percent (1.5%) per month or the highest interest rate allowed by applicable law shall be charged upon all unpaid amounts due hereunder for more than thirty (30) days.,"This Agreement may be terminated immediately by Developer under certain conditions including insolvency, failure to pay, or material breach.","{'Developer': ['Grant exclusive distribution rights to Distributor.', 'Provide support and policies to assist Distributor in promoting sales.', 'Retain ownership of all intellectual property rights.'], 'Distributor': ['Market and distribute the Products in the Territory.', 'Ensure End-Users execute a Software License Agreement.', 'Provide installation, maintenance, and support services to End-Users.']}",HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF,"1
+
+## EXCLUSIVE DISTRIBUTOR AGREEMENT
+
+EXCLUSIVE DISTRIBUTOR AGREEMENT (""Agreement"") dated as April 15, 1994 by and between IMRS OPERATIONS INC. d/b/a IMRS INC., a Delaware corporation with its principal place of business at 777 Long Ridge Road, Stamford, Connecticut 06902, U.S.A. (hereinafter referred to as ""Developer"") and Delteq Pte Ltd, a Singapore company (and a subsidiary of Wuthelam Industries (S) Pte LTD) with its principal place of business at 215 Henderson Road, #101-03 Henderson Industrial Park, Singapore 0315 (hereinafter referred to as ""Distributor"").
+
+WHEREAS, Developer has developed certain computer programs and related documentation more particularly described in Schedule A attached hereto (the ""Products"") and desires to grant distributor the right to market and distribute the Products in Singapore, Malaysia, Indonesia, Thailand, and Brunei (the ""Territory""); and
+
+WHEREAS, Distributor is in the business of marketing and distributing computer-related products and desires to have Developer grant to it the right to market and distribute the Products in the Territory.
+
+NOW, THEREFORE, in consideration of the mutual promises set forth herein, and for other good and valuable consideration, the receipt and sufficiency whereof are hereby acknowledged, the parties hereto agree as follows:
+
+## 1.   LICENSE
+
+## 1.1  Exclusive Distribution License. ------------------------------
+
+Upon the terms and subject to the conditions of this Agreement, Developer hereby grants to Distributor an exclusive, non-transferable fight and license to market and distribute the Products in the Territory. Distributor shall distribute the Products to existing and new customers of Distributor located in the Territory (the ""End-Users"") who enter into an End-User License Agreement (as hereinafter defined). The Products shall be in executable object code form only and Distributor shall have no fight to the source code of such Products. The Products distributed to End-Users shall be in exe"
+distribución,"['Erchonia Corporation', 'InnerScope Hearing Technologies Inc']",,,"Florida, USA","Failure to meet minimum performance goals shall be considered a breach of this agreement, allowing Erchonia to terminate or limit the exclusivity provisions.","Either party may terminate this Agreement in the event of a material breach by the other party, provided the breaching party is first given reasonably detailed, written notice of the breach.","{'Erchonia': ['Grant exclusive, nontransferable right to Distributor to promote, distribute and sell the Products.', 'Retain the right to add, delete, upgrade, or modify the Products.', 'Provide Products to Distributor pursuant to orders placed.'], 'Distributor': ['Use best efforts to market, promote and sell the Products.', 'Meet minimum performance goals set forth in Exhibit C.', 'Maintain appropriate records concerning the sales of the Products.']}",InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement.pdf,"## ATTACHMENT A ERCHONIA CORPORATION EXCLUSIVE DISTRIBUTOR AGREEMENT
+
+This agreement ('Agreement') is made by and between Erchonia Corporation. ('Erchonia') whose address is 650 Atlantis Rd., Melbourne, Florida, USA, 32904 and InnerScope Hearing Technologies Inc, ('Distributor') whose address is 2151 Professional Drive, Second Floor, Roseville, California, USA, 95661 hereafter referred to collectively as the ('Parties').
+
+## Recitals
+
+A. Erchonia is engaged in, among other things, the business of developing and promoting low level lasers. Erchonia desires to retain Distributor to promote, distribute and sell such equipment listed in Schedule A (the 'Products').
+
+B. Distributor is engaged in the business of, among other things, selling medical products and services, specifically for the treatment of hearing disorders.
+
+C. Distributor desires to obtain the exclusive right to distribute the Products pursuant to the terms set for in this Agreement.
+
+D. The parties agree that these recitals shall be considered a term of this Agreement.
+
+NOW, THEREFORE, the parties agree:
+
+## 1. Grant of License .
+
+- a. Subject to the terms set forth in this agreement, Erchonia grants Distributor the exclusive, nontransferable right and license to promote, distribute and sell the Products identified in Exhibit A to those type of customer specified in Exhibit B and only within the Territory specified in Exhibit B. Distributor shall only distribute or sell the Products to customers who are licensed health care professionals and meet the other requirements set forth in Exhibit B.
+- b. Erchonia retains the right, in its sole discretion, to add, delete, upgrade, or modify the Products from time to time. Upon receipt of notice of such change, Distributor shall cease to market and distribute earlier versions of the Products and/or Products deleted from Schedule A. Distributor will deliver, at Erchonia's expense, all recalled, discontinued or products otherwise rendered unmarketable (under the te"
+otro,"['Depomed, Inc.', 'King Pharmaceuticals, Inc.']",2006-06-27,2006-12-31,"California, Tennessee, Estados Unidos",,,"{'Depomed': ['Proporcionar materiales promocionales', 'Coordinar con la fuerza de ventas de King', 'Cumplir con el plan de lanzamiento'], 'King': ['Promover y comercializar el producto', 'No promover productos competidores', 'Cumplir con el plan anual']}",KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.PDF,"PROMOTION AGREEMENT by and between DEPOMED, INC. and KING PHARMACEUTICALS, INC. Dated as of June 27, 2006
+
+Portions of this Exhibit were omitted and have been filed separately with the Secretary of the Commission pursuant to the Company's application requesting confidential treatment under Rule 24b-2 of the Securities Exchange Act of 1934.
+
+## PROMOTION AGREEMENT
+
+This PROMOTION AGREEMENT (this 'Agreement') is made as of June 27, 2006 (the 'Effective Date'), by and between Depomed, Inc., a California corporation ('Depomed'), and King Pharmaceuticals, Inc., a Tennessee corporation ('King'). Each of Depomed and King is referred to herein individually as a 'party' and collectively as the 'parties.'
+
+WHEREAS, Depomed desires to engage King to promote and market the Product in the Territory (each as defined below), and King desires to promote and market the Product, all in accordance with the terms and conditions contained herein;
+
+NOW, THEREFORE, in consideration of the foregoing and of the mutual covenants herein contained, the parties hereto intending to be legally bound hereby agree as follows:
+
+## ARTICLE I
+
+## DEFINITIONS
+
+As used in this Agreement, the following terms shall have the following meanings:
+
+Section 1.1 '1000mg Formulation' has the meaning set forth in Section 6.8(a).
+
+Section 1.2 'Act' means the United States Federal Food, Drug and Cosmetic Act, 21 U.S.C. 301, et. seq. , as it may be amended from time to time, and the regulations promulgated thereunder, including the Generic Drug Act.
+
+Section 1.3 'AcuForm Patent License' has the meaning set forth in Section 10.1.
+
+Section 1.4 'Adverse Drug Experience' means any 'adverse drug experience' as defined or contemplated by 21 C.F.R. 314.80 or 312.32, associated with the Product.
+
+Section 1.5 'Adverse Drug Experience Report' means any oral, written or electronic report of any Adverse Drug Experience transmitted to any Person.
+
+Section 1.6 'Advertising/Marketing/Educational Expenses' means the direct, out-of-"
+licencia,"['Lifeway Foods, Inc.', 'Ludmila Smolyansky']",2016-03-14,,Illinois,"Lifeway will be solely responsible for the payment of all Taxes, together with any related liabilities (including interest and penalties), imposed upon it by law or any governmental authority for which Lifeway is primarily liable.",,"{'Lifeway': ['Pagar a Individual un royalty por cada producto vendido.', 'Usar los materiales de marketing sin necesidad de aprobación de Individual.', 'Indemnizar a Individual por cualquier reclamación relacionada con los materiales de marketing.'], 'Individual': ['No prestar servicios similares a productos competidores durante la vigencia del contrato.', 'Proporcionar testimonios que reflejen sus opiniones honestas.', 'No reclamar derechos sobre los materiales de marketing producidos.']}",LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement.pdf,"## ENDORSEMENT AGREEMENT
+
+This Endorsement Agreement (""Agreement"") is made this  14 th  day of March, 2016 (""Effective Date""), by and between Lifeway Foods, Inc. (""Lifeway"") with a principal business address of 6431 West Oakton Street, Morton Grove, IL 60053  and Ludmila Smolyansky (""Individual"") on her own behalf with an address of 182 N. Harbor Drive, Chicago, IL 60602 . Lifeway and Individual are collectively referred to as the ""parties,"" or individually as a ""party.""
+
+The terms of the Agreement are as follows:
+
+1.  License -  Individual grants Lifeway together with its affiliates, subsidiaries, parent companies and their representatives and employees have an unlimited, perpetual, non-exclusive, worldwide and, except as set forth in Section 9, royalty-free, right to use, reuse, publish, reproduce, perform, copy, create derivative works, exhibit, broadcast, and display throughout the world the name, image and likeness of Individual in Marketing Materials (as defined below) in connection with marketing, advertising or otherwise promoting the Lifeway products and/or services and for historical reference and display purposes and other internal purposes, including without limitation, internal sales meetings. Notwithstanding anything herein to the contrary, Lifeway shall be under no obligation to cause the Marketing Materials to be displayed, published or performed. Individual further waives the right to inspect or approve the Marketing Materials.
+
+2.  Marketing Materials - Marketing Materials shall mean those marketing, sales, advertising, publicity and promotional materials produced by Lifeway or produced on Lifeway's behalf that contain Individual's biographical materials, name, nickname, likeness, voice, photograph, signature or facsimile thereof, reviews, endorsements, testimonials, demonstrations, depictions of the same, or other identifying personal characteristics made in any and all forms of media, that reflect the personal opinions and views of the Individual"
+servicios,"['MetLife, Inc.', 'Deutsche Bank Securities Inc.', 'Deutsche Bank Trust Company Americas', 'AM Holdings LLC']",2014-08-26,,"New York, USA",,,"{'MetLife, Inc.': ['Appoint Remarketing Agents', 'Provide necessary documentation for Remarketing', 'Notify of any defaults or events of default'], 'Deutsche Bank Securities Inc.': ['Remarket the Remarketed Securities', 'Establish Reset Rates for the Securities', 'Notify the Company and other parties of the Reset Rates'], 'Deutsche Bank Trust Company Americas': ['Act as Stock Purchase Contract Agent', 'Facilitate the Remarketing process', 'Provide necessary support to the Remarketing Agents'], 'AM Holdings LLC': ['Participate in the acquisition of securities', 'Facilitate the sale of securities', 'Comply with terms of the Remarketing Agreement']}","MetLife, Inc. - Remarketing Agreement.PDF","Deutsche Bank Securities Inc. 60 Wall Street New York, New York 10005
+
+## Ladies and Gentlemen:
+
+This Remarketing Agreement is dated as of August 26, 2014 (this 'Remarketing Agreement'), among MetLife, Inc., a Delaware corporation (the 'Company'), and Deutsche Bank Securities Inc. ('Deutsche Bank') (the 'Remarketing Agents,' which expression shall include any institution appointed as a Remarketing Agent in accordance with Section 8 hereof), and Deutsche Bank Trust Company Americas, not individually but solely as Stock Purchase Contract Agent (as defined below) and as attorney-in-fact of the holders of Stock Purchase Contracts (as defined below). The Company and the Remarketing Agents will enter into a Pricing Agreement, to be dated the Remarketing Date (as defined below) (the 'Pricing Agreement'), which will set forth, inter alia , the final terms of the Remarketed Securities (as defined below) and the Remarketing Fee (as defined below). The Remarketing Agents are undertaking to remarket Series E Senior Component Debentures, Tranche 1, due 2018 (principal amount $1,000 per Series E Senior Component Debenture) (the 'First Tranche Series E Debt Securities') and Series E Senior Component Debentures, Tranche 2, due 2045 (principal amount $1,000 per Series E Senior Component Debenture) (the 'Second Tranche Series E Debt Securities'), whose terms will each be modified in the event of a Successful Remarketing (as defined below), as provided in the notice of remarketing from the Company, dated August 26, 2014 (the 'Notice') pursuant to Section 3.3(a) of the Twenty-Second Supplemental Indenture (as defined below) and Section 5.2(a)(iv) of the Stock Purchase Contract Agreement (as defined below) (such securities, as so modified from and after a Successful Remarketing (whether or not such securities were remarketed by the Remarketing Agents), the 'Securities'). Upon a Successful Remarketing, the Stated Maturity (as defined in the Indenture (as defined below)) of the First Tran"
+distribución,"['COMWARE TECHNICAL SERVICES', 'INTERNATIONAL TEST SYSTEMS, INC.']",2000-04-15,2000-10-15,"Texas, USA","En el evento de no cumplir con los requisitos de compra mínima, el contrato se terminará automáticamente.",Cualquiera de las partes puede terminar el contrato con 30 días de aviso por escrito.,"{'COMWARE': ['Usar los mejores esfuerzos para comercializar y vender los Productos.', 'Proporcionar retroalimentación de marketing a ITS.', 'Entrenar a los clientes sobre los productos de ITS.'], 'ITS': ['Entregar sistemas funcionales no más tarde de 30 días después de recibir el pedido.', 'Proporcionar soporte técnico gratuito durante 30 días.', 'Ser responsable de la producción de folletos describiendo los productos.']}","OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT.PDF","## DISTRIBUTOR AGREEMENT
+
+## 1. CERTIFICATION AND IDENTIFICATION:
+
+COMWARE TECHNICAL SERVICES OF 17922 SKY PARK CIRCLE, SUITE E, IRVINE, CALIFORNIA 92614-6414  (COMWARE) certifies that the Products furnished under this agreement by INTERNATIONAL TEST SYSTEMS, INC. OF 4703 SHAVANO OAK, SUITE 102, SAN ANTONIO, TEXAS 78249 (ITS) will be incorporated by COMWARE as a part of COMWARE'S systems which  COMWARE  sells or leases to  unaffiliated  third  parties in the  regular course of  COMWARE'S  business  and that  COMWARE'S  own  contribution  to these systems reflect a verifiable value added.  COMWARE also represents that it is an experienced  user of  computer  equipment  and  software  sufficiently  like the Products,  as  defined  below,  and  that it needs  only  minor  support  in the incorporation of the Products into its lines of business.
+
+## 2. DEFINITIONS:
+
+INITIAL DISTRIBUTION
+
+PERIOD:                    April 15, 2000 through October 15, 2000 (6 Months from the Effective Date)
+
+PRODUCTS:                   The CircuiTest 2000S In-Circuit Test System
+
+The CircuiTest 2100 Scanner Expansion
+
+EXCLUSIVE TERRITORIES:      The 48 Contiguous United States
+
+EFFECTIVE DATE:             The earlier of the date Comware orders and pays for a minimum of $22,710 worth of Products, in any combination, or April 15, 2000.
+
+3. EXCLUSIVE RIGHTS: Upon the effective date of this agreement COMWARE shall have the exclusive right to purchase, at the DISCOUNTS described below, and resell Products to potential customers during the Initial Distribution Period, based on the following terms and conditions:
+2. (a)    COMWARE must purchase no less than $22,710.00 worth of Products, in any combination,  by April 15, 2000.  This initial order shall be evidenced by valid  purchase  order from  COMWARE to be  received by ITS no later than 5:00PM April 1, 2000,  with payment to be received by ITS no later than April 15,  2000.  In the event  either of these dates are not met, this Agreement will "
+alianza estratégica,"['PHL VARIABLE INSURANCE COMPANY', 'PHOENIX LIFE INSURANCE COMPANY', 'PHOENIX EQUITY PLANNING CORPORATION', 'INVESTORS CAPITAL CORPORATION']",,,"State of Massachusetts, State of Connecticut, State of New York, State of Delaware",,This Agreement shall commence on the Effective Date and shall continue until it is terminated in accordance with the provisions of Section 15 of this Agreement.,"{'PHL VARIABLE INSURANCE COMPANY': ['Devote commercially reasonable resources to ensure performance of duties.', 'Take all commercially reasonable efforts to qualify the offer and sale of the GIE.', 'Provide administrative services as set forth on Exhibit A.'], 'PHOENIX LIFE INSURANCE COMPANY': ['Devote commercially reasonable resources to ensure performance of duties.', 'Take all commercially reasonable efforts to qualify the offer and sale of the GIE.', 'Provide administrative services as set forth on Exhibit A.'], 'PHOENIX EQUITY PLANNING CORPORATION': ['Devote commercially reasonable resources to ensure performance of duties.', 'Take all commercially reasonable efforts to qualify the offer and sale of the GIE.', 'Provide administrative services as set forth on Exhibit A.'], 'INVESTORS CAPITAL CORPORATION': ['Devote commercially reasonable resources to ensure performance of duties.', 'Use reasonable efforts to maintain all material licenses and permits.', 'Conduct business operations in compliance with applicable Law.']}",PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF,"## STRATEGIC ALLIANCE AGREEMENT
+
+This agreement ( ' Agreement ' ), is entered into as of the date on which the Registration Statement is declared effective by the SEC (the ' Effective Date ' ), by and among PHL VARIABLE INSURANCE COMPANY ( ' PHLVIC ' ), PHOENIX LIFE INSURANCE COMPANY , ( ' PLIC ' and, together with PHLVIC, ' PHL Variable ' ), PHOENIX EQUITY PLANNING CORPORATION ( ' PEPCO ' and, together with PHLVIC and PLIC, the ' PHL Parties ' ), and INVESTORS CAPITAL CORPORATION ( ' ICC ' ). Except as otherwise defined, capitalized terms used herein shall have the meanings given to them in Section 1 Definitions, below.
+
+## RECITALS
+
+A. PHL Variable will offer to issue the GIE to ICC Customers.
+
+B. ICC is a broker dealer that is registered under the 1934 Act and with FINRA and an investment adviser that is registered with the SEC under the Advisers Act and doing business as an investment adviser as Investors Capital Advisory Services ( ' ICAS ' ).
+
+C. ICAS has established certain asset allocation Models that are eligible for use with the GIE, and in the future may establish other Models that become eligible for use with the GIE.
+
+D. ICC and the Phoenix Parties have previously entered into a Selling Agreement, effective as of December 1, 2002 and the addition of GIE to the Selling Agreement effective as of the Effective Date, pursuant to which ICC will solicit sales of the GIE to ICC Customers.
+
+E. The Parties desire to set forth herein certain of their respective duties and obligations in connection with the GIE, all upon the terms and subject to the conditions more fully set forth below.
+
+NOW, THEREFORE, in consideration of the foregoing recitals, the mutual covenants and obligations hereinafter set forth, and for other good and valuable considerations, the receipt and sufficiency of which are hereby acknowledged, the Parties hereto, intending to be legally bound, agree as follows:
+
+## SECTION 1 DEFINITIONS
+
+- 1.01 1933 Act. The Securities Act of 1933, as amended."
+servicios,"['Allscripts Healthcare, LLC', 'Phreesia, Inc.']",2015-12-10,,"North Carolina, Delaware",,,"{'Allscripts': ['Obtain the right to market, sublicense, and make available software and services', ""Enforce terms of Customer Agreements that protect Company's Intellectual Property"", 'Provide Implementation Services for Installed Software and Subscription Software Services'], 'Phreesia': ['Provide Merchant Processing Services', 'Assist in conducting configuration and acceptance testing of Subscription Software Services', 'Ensure compliance with OFAC and Member Bank criteria for Merchant Processing Services Customers']}","PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.PDF","CERTAIN CONFIDENTIAL INFORMATION CONTAINED IN THIS DOCUMENT, MARKED BY [***], HAS BEEN OMITTED BECAUSE IT IS NOT MATERIAL AND WOULD LIKELY CAUSE COMPETITIVE HARM TO THE COMPANY IF PUBLICLY DISCLOSED.
+
+## STRATEGIC ALLIANCE AGREEMENT
+
+This Strategic Alliance Agreement (this 'Agreement'), effective as of December 10, 2015 (the 'Effective Date'), is by and between Allscripts Healthcare, LLC, a North Carolina limited liability company ('Allscripts') on behalf of itself and its Affiliates and Phreesia, Inc., a Delaware corporation (the 'Company' or 'Phreesia'). Allscripts and the Company are sometimes referred to herein as a 'Party' and collectively as the 'Parties'.
+
+## RECITALS
+
+WHEREAS, Allscripts is a leading provider of clinical and revenue cycle software, connectivity and information solutions for physicians, including its practice management solutions;
+
+WHEREAS, the Company provides Merchant Processing Services, Eligibility and Benefit Services, and Patient Intake Management Offerings within the healthcare industry;
+
+WHEREAS, the Company has developed, licenses, and makes available (as applicable) certain software and services described herein; and
+
+WHEREAS, Allscripts desires to obtain the right to market, sublicense, and make available such software and services and cause the Company to provide such software and services, either to Allscripts or to third parties, on the terms and conditions set forth in this Agreement.
+
+## AGREEMENT
+
+NOW, THEREFORE, for good and valuable consideration, and in consideration of the mutual covenants and conditions herein contained, the Parties agree as follows:
+
+1. Definitions . For purposes of this Agreement, the following terms have the meanings ascribed thereto in this Section 1:
+
+'Affiliate' means, with respect to a Person, any other Person that directly or indirectly, through one or more intermediaries, controls, is controlled by, or is under common control with, such Person. For purposes of this definition, the term 'control'"
+no competencia,"['Quaker Chemical Corporation', 'Gulf Houghton Lubricants Ltd.', 'Gulf Oil International Limited', 'GOCL Corporation Limited', 'Gulf Oil Lubricants India, Ltd.']",2019-08-01,,Commonwealth of Pennsylvania,Buyer shall be entitled to seek injunctive relief (including specific performance) against the Sellers for breach of this Agreement.,,"{'Buyer': ['Hold in confidence any and all information concerning Buyer, the Company and the Company Subsidiaries.', 'Notify Buyer if compelled to disclose any information by judicial or administrative process.', 'Seek injunctive relief for breach of this Agreement.'], 'Sellers': ['Not to compete with the Combined Business during the NonCompete Period.', 'Not to solicit employees of the Combined Business during the Non-Solicit Period.', 'Hold in confidence any and all information concerning Buyer and the Company.']}",Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT.PDF,"NON-COMPETITION AND NON-SOLICITATION AGREEMENT BACKGROUND
+
+## EXHIBIT 10.2 EXECUTION VERSION
+
+THIS NON-COMPETITION AND NON-SOLICITATION AGREEMENT (this ' Agreement '), dated as of August 1, 2019 (the ' Effective Date '), is entered into by Quaker Chemical Corporation (' Buyer '), a Pennsylvania corporation, Gulf Houghton Lubricants Ltd., a company incorporated in the Cayman Islands (' Gulf Houghton '), Gulf Oil International Limited, a company incorporated in the Cayman Islands (' Gulf International '), and GOCL Corporation Limited, a public limited company incorporated in India (' Gulf Oil ' and, together with Gulf Houghton and Gulf International, the ' Sellers ' and each, a ' Seller '). In addition, Gulf Oil Lubricants India, Ltd, a public limited company incorporated in India (' Gulf India '), is executing this Agreement solely for purposes of Section 1(c) [Confidentiality; Non-competition; Non-solicitation] .
+
+WHEREAS, Gulf Houghton owns 3,074,270.00 of the outstanding ordinary shares (the ' Shares ') in Global Houghton Ltd., an exempted company incorporated under the Laws of the Cayman Islands (the ' Company '); Gulf International owns approximately 90% of Gulf Houghton; and Gulf Oil is an indirect owner of approximately 10% of Gulf Houghton.
+
+WHEREAS, The Company and its subsidiaries are engaged in the business of manufacturing, distributing and/or selling one or more of the following formulated chemical specialty product lines: fire resistant hydraulic fluids, semi-synthetic and specialty metalworking fluids, cleaning fluids, cold-rolling oils, hot-rolling oils, and specialty industrial greases (such business, as conducted by the Company and its Subsidiaries as of the Effective Date, the ' Company Business ').
+
+WHEREAS, Buyer and its subsidiaries are engaged in the business of manufacturing, distributing and/or selling the following formulated chemical specialty product lines or chemical management services (' CMS '), (i) rolling lubricants (used by manufactu"
+colaboración,"['NETTAXI Online Communities, Inc.', 'Solutions Media, Inc.']",1999-11-05,,"California, United States","SpinRecords.com shall defend, indemnify and hold NETTAXI harmless from any and all damages, liabilities, costs and expenses incurred by NETTAXI as a result of any breach of this Agreement.",NETTAXI may terminate this Agreement at any time for its convenience with sixty days prior written notice. SpinRecords.com may also terminate for no reason with the same notice.,"{'NETTAXI': ['Provide electronic copies of the NETTAXI Brand Features upon request.', 'Use reasonable commercial efforts to market the SpinRecords.com Brand Features.', 'Maintain ownership of the NETTAXI Brand Features and related Intellectual Property Rights.'], 'SpinRecords.com': ['Brand the SpinRecords.com Pages with the NETTAXI Brand Features.', 'Use reasonable commercial efforts to market the NETTAXI Brand Features.', 'Maintain ownership of the SpinRecords.com Brand Features and related Intellectual Property Rights.']}",RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement.pdf,"## CO-BRANDING AGREEMENT (FORM)
+
+This CO-BRANDING AGREEMENT (the ""Agreement"") is made and entered into as of Nov  5,  1999, (the ""Effective Date"") by and between NETTAXI Online Communities, Inc.,  a  Delaware  corporation with principal offices at 2165 S. Bascom Avenue, Campbell,  California  95008  (""NETTAXI""),  and  Solutions  Media,  Inc.,  dba SpinRecords.com a Delaware Corporation, with offices at 11440 West Barnardo Ct., Suite  170,  San  Diego,  CA  32127  (""SpinRecords.com""  or  ""Client"").
+
+RECITALS
+
+- A.     NETTAXI  is  in  the business of providing entertainment, education, and  information  services over the world wide web through its Internet web site at  http://www.NETTAXI.com.
+- B.     SpinRecords.com  is  in  the business of providing entertainment and information  services  over  the  World Wide Web through its internet website at http://www.spinrecords.com.
+- C.     NETTAXI and SpinRecords.com desire co-brand their services under the terms  and  conditions  set  forth  herein.
+
+AGREEMENT
+
+NOW,  THEREFORE,  in consideration of the mutual promises contained herein, the  parties  hereby  agree  as follows:
+
+## 1.     DEFINITIONS
+
+- 1.1     ""Spinrecords.com Brand Features"" means the SpinRecords.com name and logo  and  other  trademarks,  trade  names  and service names including but not limited  to those set forth on Exhibit A attached hereto and incorporated herein ---------
+- by  reference  and  all  Intellectual  Property  Rights  related  thereto. SpinRecords.com  Brand  Features  shall include any derivatives, improvements or modifications  thereto  or  thereof and any Intellectual Property rights related thereto.
+- 1.2     ""SpinRecords.com  Pages""  means the SpinRecords.com Web-based pages that incorporate certain SpinRecords.com services, as the same may be updated or modified  from  time  to  time  in  SpinRecords.com's sole discretion, currently located  at  http://www.spinrecords.com.
+- 1.3     ""Impressions""  means  the loading of all or part"
+servicios,"['PennTex North Louisiana Operating, LLC', 'MRD Operating LLC']",2015-04-14,,Texas,Carrier may terminate the Agreement without penalty if Shipper fails to cure a default within specified timeframes.,Either Party may terminate the Agreement by providing thirty (30) calendar days' prior written notice.,"{'Carrier': ['Provide transportation services for Shipper Product.', 'Design, engineer, and construct the System.', 'Comply with the Tariff.'], 'Shipper': ['Deliver Shipper Product to the System.', 'Pay rates for Shipper Product transported.', 'Comply with the Tariff.']}",RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement.pdf,"## TRANSPORTATION SERVICES AGREEMENT
+
+This Transportation Services Agreement (this ' Agreement ') is made and entered into this 14th day of April, 2015 (the ' Effective Date '), by and between PennTex North Louisiana Operating, LLC, a Delaware limited liability company (' Carrier '), and MRD Operating LLC, a Delaware limited liability company (' Shipper '). Shipper and Carrier may be referred to individually as a ' Party ,' or collectively as the ' Parties .'
+
+## WITNESSETH:
+
+WHEREAS , Shipper has title to or the right to transport and/or sell Shipper Product (as defined below); and
+
+WHEREAS , Shipper desires for Carrier to (i) design, engineer and construct the System (as defined below) to enable Carrier to be able to provide transportation and related services for Shipper Product and (ii) transport Shipper Product on the System; and
+
+WHEREAS , Carrier desires to (i) design, engineer and construct the System and (ii) transport Shipper Product on the System.
+
+NOW THEREFORE , in consideration of the mutual promises, covenants and agreements herein contained, the Parties hereby covenant and agree as follows:
+
+## ARTICLE I CERTAIN DEFINITIONS
+
+Unless otherwise required by the content, the terms defined in this ARTICLE I shall have, for all purposes of this Agreement, the respective meanings set forth in this ARTICLE I:
+
+' Affiliate ' shall mean, when used with respect to any Person, any other Person that, directly or indirectly, through one or more intermediaries, controls, is controlled by, or is under common control with such Person. For this purpose, 'control' of any Person shall mean the possession, directly or indirectly, of the power to direct or cause the direction of the management and policies of such Person, by ownership of voting interest, by contract or otherwise. For the purposes of this Agreement, (i) with respect to PennTex Midstream Partners, LLC and its subsidiaries, the term 'Affiliate' shall exclude Memorial Resource Development Corp. and each of its"
+otro,"['KIOSKCONCEPTS,INC.', 'THEGRILLEDCHEESETRUCK,INC.']",,,STATE OF NEW YORK,,,"{'KIOSKCONCEPTS,INC.': None, 'THEGRILLEDCHEESETRUCK,INC.': None}",SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement4.pdf,"## ADDENDUM REQUIRED BY THE DEPARTMENT OF LAW OF THE STATE OF NEW YORK
+
+The following Items are required to be included within the Disclosure Document and shall be deemed to supersede the language in the Disclosure Document itself:
+
+## 3. LITIGATION
+
+Neither the Franchisor, its Predecessor nor any person listed under Item 2 or an affiliate offering franchises under Franchisor's principal trademark:
+
+- (A) has an administrative, criminal or civil action pending against that person alleging: a felony; a violation of a franchise, antitrust or securities law; fraud; embezzlement; fraudulent conversion; misappropriation of property; unfair or deceptive practices; or comparable civil or misdemeanor allegations.
+- (B) has been convicted of a felony or pleaded nolo contendere to a felony charge or, within the ten year period immediately preceding the application for registration, has been convicted of or pleaded nolo contendere to a misdemeanor charge or has been the subject of a civil action alleging: violation of a franchise; anti-fraud or securities law; fraud; embezzlement; fraudulent conversion or misappropriation of property; unfair or deceptive practices; or comparable allegations.
+- (C) is subject to a currently effective injunctive or restrictive order or decree relating to the franchise, or under a Federal, State or Canadian franchise, securities, antitrust, trade regulation or trade practice law, resulting from a concluded or pending action or proceeding brought by a public agency; or is subject to any currently effective order of any national securities association or national securities exchange, as defined in the Securities and Exchange Act of 1934, suspending or expelling such person from membership in such association or exchange; or is subject to a currently effective injunctive or restrictive order relating to any other business activity as a result of an action brought by a public agency or department, including, without limitation, actions affecting a li"
+cooperación,"['Spôk Holdings, Inc.', 'White Hat Strategic Partners LP', 'White Hat SP GP LLC', 'White Hat Capital Partners LP', 'White Hat Capital Partners GP LLC']",2020-06-18,,Delaware,,This Agreement shall immediately and automatically terminate upon the expiration of the Support Period.,"{'Spôk Holdings, Inc.': ['Reimburse the White Hat Parties for their out-of-pocket expenses.', 'Issue a press release and file a Current Report on Form 8-K.', 'Take necessary action to nominate Brett Shockley for election to the Board.'], 'White Hat Parties': ['Vote all shares of Common Stock beneficially owned at the 2020 Annual Meeting.', 'Not attempt to call a special meeting of stockholders.', 'Provide written evidence of the votes made to the Company.']}","SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT.PDF","## COOPERATION AGREEMENT
+
+This Cooperation Agreement (' Agreement ') is entered into as of June 18, 2020, by and between Spôk Holdings, Inc., a Delaware corporation (the ' Company '), and White Hat Strategic Partners LP, a Delaware limited partnership, White Hat SP GP LLC, a Delaware limited liability company, White Hat Capital Partners LP, a Delaware limited partnership, and White Hat Capital Partners GP LLC, a Delaware limited liability company (collectively, the ' White Hat Parties ') (each of the Company and the White Hat Parties, a ' Party ' to this Agreement, and collectively, the ' Parties ').
+
+## RECITALS
+
+WHEREAS, the White Hat Parties have voting power or sole dispositive power or otherwise have beneficial ownership of 319,708 shares (the ' Current Position ') of the common stock, par value $0.0001 per share, of the Company (the ' Common Stock ') as of the date of this Agreement; and
+
+WHEREAS, as of the date of this Agreement, the Company and the White Hat Parties have determined to come to an agreement with respect to certain matters set forth below; and
+
+NOW, THEREFORE, in consideration of the foregoing premises and the mutual covenants and agreements contained herein, and for other good and valuable consideration, the receipt and sufficiency of which are acknowledged, the Parties to this Agreement, intending to be legally bound, agree as follows:
+
+## 1. Board Nominations; Certain Information.
+
+(a) Brett Shockley (the ' New Director ') has provided the Company with responses to a Director and Officer Questionnaire customarily used for NASDAQ-listed companies and certain biographical information in compliance with Item 401 of Regulation S-K as promulgated by the Securities and Exchange Commission (the ' SEC ') (collectively, the ' Information '), has executed all documents required to be executed by directors of the Company, and has cooperated with a background check.
+
+(b) Based on the Information, the Nominating and Governance Committee (the ' Nominating"
+alianza estratégica,"['Sucampo Pharmaceuticals, Inc.', 'Sucampo Pharma, LLC.', 'R-Tech Ueno, Ltd.']",2015-08-26,,Japanese law,,,"{'Acquiror': ['Commence the Offer on August 27, 2015', 'Support the Offer and recommend holders to tender their shares', 'Enter into a Stock Purchase Agreement'], 'Company': ['Support the Offer and recommend holders to tender their shares', 'Maintain ordinary course of business during the Restricted Period', 'Provide cooperation with Acquiror in making the Offer']}","SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF","STRATEGIC ALLIANCE AGREEMENT dated as of August 26, 2015 among Sucampo Pharmaceuticals, Inc., Sucampo Pharma, LLC. and R-Tech Ueno, Ltd.
+
+Exhibit 10.2
+
+## TABLE OF CONTENTS
+
+## ARTICLE I DEFINITIONS AND INTERPRETATION
+
+| Section 1.01 Definitions                                                        | 2                                      |
+|---------------------------------------------------------------------------------|----------------------------------------|
+| Section 1.02 Interpretation                                                     | 8                                      |
+| ARTICLE IITRANSACTION                                                           | ARTICLE IITRANSACTION                  |
+| Section 2.01 Strategic Alliance                                                 | 8                                      |
+| Section 2.02 Obligations of Acquiror                                            | 9                                      |
+| Section 2.03 Obligations of the Company                                         | 11                                     |
+| ARTICLEIIIREPRESENTATIONSANDWARRANTIES                                          | ARTICLEIIIREPRESENTATIONSANDWARRANTIES |
+| Section 3.01 Representations and Warranties of the Company                      | 11                                     |
+| Section 3.02 Representations and Warranties of Acquiror                         | 12                                     |
+| ARTICLEIVCOVENANTSOFTHEPARTIES                                                  | ARTICLEIVCOVENANTSOFTHEPARTIES         |
+| Section 4.01 The Company's Obligation                                           | 12                                     |
+| Section 4.02 Consummation of the Squeeze-out                                    | 15                                     |
+| Section 4.03 Applications and Consents; Governmental Communications and Filings | 15                                     |
+| Section 4.04 Further Assuranc"
+joint venture,"['Baoding Fengfan Group Limited Liability Company', 'Valence Technology, Inc.']",,,People's Republic of China,,"If the non-passage of a resolution concerning management or financial matters results in a material adverse effect on the economic benefits derived by one or both Parties from their respective investments in the Joint Venture Company, then a Party whose benefits are adversely and materially affected may terminate this Contract.","{'Party A': ['Handle all applications to the relevant Examination and Approval Authority in China.', 'Assist the Joint Venture Company in processing the application for the right to the use of a site.', 'Provide Party B with copies of all approvals and licenses.'], 'Party B': ['Handle the purchase of equipment, machinery, tools and other materials.', 'Provide necessary technical personnel for installing and testing equipment.', 'Train the management personnel, technical personnel and operation workers.']}",VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.PDF,"## EXHIBIT 10.3
+
+## JOINT VENTURE CONTRACT
+
+CHAPTER 1 GENERAL PROVISIONS
+
+In accordance with the Law of the People's Republic of China on Joint Ventures Using Chinese and Foreign Investment (the ""Joint Venture Law"") and other relevant Chinese laws and regulations, Fengfan Group Limited Liability Company and Valence Technology Inc., in accordance with the principle of equality and mutual benefit and through friendly consultations, agree to jointly invest to establish a joint venture enterprise in Baoding City, Hebei Province of the People's Republic of China.
+
+CHAPTER 2 PARTIES TO THIS CONTRACT
+
+Article 1      Parties to this Joint Venture Contract
+
+1.      Baoding Fengfan Group Limited Liability Company (hereinafter referred to as Party A), established and existing under the laws of the People's Republic of China (""PRC""), registered with the No. 1306001000338 Business License in China.
+
+Legal address: 8 Fuchang Road, Baoding City, Hebei Province, PRC
+
+Legal Representative of Party A:
+
+Name:  Mengli Chen
+
+Position:  CHAIRMAN AND GENERAL MANAGER
+
+Nationality:  Chinese
+
+2.      Valence Technology, Inc., (hereinafter referred to as Party B), established and existing under the laws of the State of Delaware in the United States of America (""USA"").
+
+Registered address: 301 Conestoga Way, Henderson, Nevada 89015, USA
+
+Legal Representative of Party B:
+
+Name:  Stephan B. Godevais
+
+Position:  CHAIRMAN AND CEO
+
+Nationality:  United States of America
+
+3.      Each of the Parties hereby represents and warrants to the other Party that, as of the date hereof and as of the Effective Date:
+
+Page 1
+
+- (1)    such Party is duly organized, validly existing and in good standing under the laws of the place of its establishment or incorporation;
+- (2)    such Party has all requisite power and approval required to enter into this Contract and, upon the Effective Date, will have all requisite power and approval to perform fully each and every one of its obligations hereunder;
+- (3)    such P"
+otro,"['UBS AG', 'Wells Fargo Bank, N.A.']",2006-04-01,2009-04-01,New York,The 'Breach of Agreement' provisions of Section 5(a)(ii) of the ISDA Form will be applicable to UBS AG and inapplicable to the Counterparty.,UBS AG shall be entitled to designate an Early Termination Date pursuant to Section 6 of the Agreement in respect of this Transaction only as a result of a Termination Event.,"{'UBS AG': ['Pay the Fixed Amount on the Fixed Rate Payer Payment Date.', 'Provide Swap Financial Disclosure as required.', 'Not institute bankruptcy proceedings against Counterparty.'], 'Counterparty': ['Pay the Fixed Amount on the Fixed Rate Payer Payment Date.', 'Comply with the provisions set forth in the Swap Disclosure Event.', 'Provide necessary documents as required.']}",WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF,"EXHIBIT 10.3
+
+Yield Maintenance Agreement
+
+[LOGO UBS]
+
+Date:               27 April 2006
+
+To:                 Wells Fargo Bank, N.A., not individually, but solely as Master Servicer on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust (""Counterparty"")
+
+Attention:          Swaps Administration
+
+From:               UBS AG, London Branch (""UBS AG"")
+
+Subject:            Interest Rate Cap Transaction UBS AG Ref: 37346733
+
+Dear Sirs
+
+The purpose of this communication is to confirm the terms and conditions of the Transaction entered into between us on the Trade Date specified below. This Confirmation constitutes a ""Confirmation"" as referred to in the Master Agreement or Agreement specified below.
+
+The definitions contained in the 2000 ISDA Definitions as published by the International Swaps and Derivatives Association, Inc., are incorporated into this Confirmation. In the event of any inconsistency between any of the definitions listed above and this Confirmation, this Confirmation will govern.
+
+If you and we are parties to a master agreement that governs transactions of this type (whether in the form of the 1992 ISDA Master Agreement (Multicurrency-Cross Border)(the ""ISDA Form"") or any other form (a ""Master Agreement""), then this Confirmation will supplement, form a part of, and be subject to that Master Agreement. If you and we are not parties to such a Master Agreement, then you and we agree to use all reasonable efforts promptly to negotiate, execute and deliver an agreement in the form of the ISDA Form, with such modifications as you and we will in good faith agree. Upon the execution by you and us of such an agreement, this Confirmation will supplement, form a part of and be subject to and governed by that agreement, except as expressly modified below. Until we execute and deliver that agreement, this Confirmation, together with all other documents referring to the ISDA Form (each a ""Confirmation"") confirming transactions (each a ""Transaction"") entered in"
+licencia,"['BOSCH TECHNOLOGIES, LLC', 'BOSCH INTERNATIONAL, LLC']",2015-12-01,,"Nevada, USA","CLIENT agrees to defend, indemnify and hold harmless BOSCH from any claims, actions or proceedings.",,"{'BOSCH': ['Assist CLIENT in obtaining necessary licenses and permits.', 'Manufacturing and delivery of the product.', 'Maintain confidentiality of product generation and delivery.'], 'CLIENT': ['Responsible for all costs related to marketing and sales.', 'Not to disclose Proprietary Information to third parties.', 'Shipping and delivery cost of product to end user.']}","XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.PDF","## STRATEGIC ALLIANCE AGREEMENT
+
+THIS AGREEMENT is made on this 1 st  day of December, 2015 by and between BOSCH INTERNATIONAL, LLC, a Nevada Limited Liability Company located at 3753 Howard Hughes Pkwy #200 Las Vegas NV 89169 (hereinafter ""CLIENT""), and BOSCH TECHNOLOGIES, LLC, a Nevada Limited Liability Company located at 6795  Edmonds Street 3rd Floor, Las Vegas, NV 89118 (hereinafter ""BOSCH"").
+
+1. PARTIES:
+- a) BOSCH TECHNOLOGIES, LLC (""BOSCH""); and
+- b) BOSCH INTERNATIONAL, LLC (""CLIENT"")
+2. STRATEGIC ALLIANCE: Title of this relationship and agreement between BOSCH and CLIENT are detailed as follows: Both CLIENT and BOSCH act as two separate and individual companies operating independently of each other. BOSCH and CLIENT do not have any controlling interest of each other and are independently run and responsible for all of operations, reporting, taxes, liabilities and relationships. BOSCH reserves the right in keeping product generation and delivery confidential in which is not available for any type of audit. BOSCH reserves the right to share rights given unless it disrupts and/or interferes with CLIENTS business and/or productivity.
+3. PRODUCT: ""Product "" BOSCH"" has acquired, developed and continues to develop, a business using proprietary ""Nano Printed Lights,"" and associated other products (the ""Products""). BOSCH calls this Nano Printed Lights product ""Printed LightSheets"" which is considered the ""Product Name"".
+4. PRODUCT NAME: ""PRINTED LIGHT SHEETS"" is the name and title CLIENT will use to market for Nano Printed Lights.
+5. RIGHTS GRANTED: BOSCH hereby grants CLIENT the ""Exclusive Distribution License Rights"" sell and distribute the Products within the ""Territory"". BOSCH hereby grants CLIENT un-exclusive ""Reserved Rights"" to sell and distribute the ""Product"" within the ""Territory"".
+6. EXCLUSIVE RIGHTS: Bosch hereby grants to Client the exclusive rights to sell and distribute the Product, subject to the Territory as set forth below, to certain select compa"
